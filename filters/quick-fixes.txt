@@ -1,0 +1,5 @@
+! Title: SafeView quick fixes
+! Read by SafeView 0.2.29 and later with the other filter lists: exceptions for a rule of theirs that breaks a site.
+! Same syntax as uBlock Origin. To take a fix back, remove its line; do not delete this file.
+! Example (the player of a site let in):
+! @@||player.example.com^$script,domain=example.com
